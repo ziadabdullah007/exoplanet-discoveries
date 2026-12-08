@@ -1,0 +1,2 @@
+# Team 1 ingestion scripts use only the Python standard library (Python 3.9+).
+# Teams 2 and 3 should append their own dependencies below (e.g. pandas, requests, beautifulsoup4, matplotlib, pyyaml).

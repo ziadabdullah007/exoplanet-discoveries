@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Raw downloaded data
+data/raw/
+
+# Raw and duplicate intermediate datasets
+data/interim/*_raw.csv
+data/interim/*_shared.csv
+data/interim/xml_planets.csv
+data/interim/wikipedia_planets.csv
+data/raw/
+data/interim/*_raw.csv

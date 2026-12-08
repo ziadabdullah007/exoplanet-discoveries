@@ -1,0 +1,309 @@
+target_source,target_normalized_name,reference_source,candidate_normalized_name,similarity_score,review_status,reviewer_notes
+xml,14 her c,nasa,14 her b,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,16 cygni b b,nasa,16 cyg b b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,2mass j01033563-5515561 a b,nasa,2mass j01033563-5515561 ab b,0.9818,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,beta pic b,nasa,bet pic b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,beta pic c,nasa,bet pic c,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,cfhtwir-oph 98 a b,nasa,cfhtwir-oph 98 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ci tau b,nasa,ci tau c,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,epic 201170410 b,nasa,epic 201170410 02,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,epic 201596316 b,nasa,epic 201595106 b,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,epic 201757695 b,nasa,epic 201757695 02,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gj 143 c,nasa,gj 143 b,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gj 229 c,nasa,gj 229 a c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gj 411 c,nasa,gj 411 b,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gj 9066 b,nasa,gj 9066 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 1214 b,nasa,gliese 12 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 163 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 176 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 179 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 221 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 328 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 581 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,gliese 832 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hat-p-46 c,nasa,hat-p-44 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hat-p-48 b,nasa,hat-p-4 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hats-19 b,nasa,hats-1 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hats-20 b,nasa,hats-2 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hats-21 b,nasa,hats-1 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hats-74a b,nasa,hats-74 a b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 100546 c,nasa,hd 100546 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 10180 b,nasa,hd 10180 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 10180 i,nasa,hd 10180 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 10180 j,nasa,hd 10180 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 102272 c,nasa,hd 102272 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 102365 b,nasa,hd 108236 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 108236 d,nasa,hd 108236 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 109749 a b,nasa,hd 109749 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 110014 c,nasa,hd 110014 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 114613 b,nasa,hd 1461 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 114729 a b,nasa,hd 114729 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 114762 b,nasa,hd 114729 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 115594 b,nasa,hd 115954 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 117618 02,nasa,hd 117618 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 11964 a b,nasa,hd 11964 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 11964 a c,nasa,hd 11964 c,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 122430 b,nasa,hd 124330 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 122562 b,nasa,hd 122562 c,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 126614 a b,nasa,hd 126614 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 131399 ab,nasa,hd 113996 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 132563 b b,nasa,hd 132563 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 13724 b,nasa,hd 13724 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 142 a b,nasa,hd 142 a d,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 142 a c,nasa,hd 142 a d,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 1461 d,nasa,hd 1461 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 1461 e,nasa,hd 1461 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 147513 a b,nasa,hd 147513 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 16141 a b,nasa,hd 16141 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 175607 c,nasa,hd 175607 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 176051 b,nasa,hd 1605 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 177830 a b,nasa,hd 177830 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 177830 a c,nasa,hd 177830 c,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 188015 a b,nasa,hd 188015 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 189733 a b,nasa,hd 189733 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 195019 a b,nasa,hd 195019 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 196050 a b,nasa,hd 196050 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 19994 a b,nasa,hd 19994 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 204313 d,nasa,hd 204313 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 20794 c,nasa,hd 20794 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 213240 a b,nasa,hd 213240 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 219134 e,nasa,hd 219134 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 222582 a b,nasa,hd 222582 b,0.9167,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 22946 b,nasa,hd 22496 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 22946 c,nasa,hd 22946 d,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 27442 a b,nasa,hd 27442 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 38529 a b,nasa,hd 38529 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 38529 a c,nasa,hd 38529 c,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 40307 e,nasa,hd 40307 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 40979 a b,nasa,hd 40979 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 41248 b,nasa,hd 12484 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 46375 a b,nasa,hd 46375 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 47536 c,nasa,hd 45364 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 59686 b,nasa,hd 59686 a b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 73256 b,nasa,hd 73256 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 7449 c,nasa,hd 7449 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 75289 a b,nasa,hd 75289 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 89744 a b,nasa,hd 89744 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 9578 b,nasa,hd 5278 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hd 984 b,nasa,hd 94834 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hip 11952 b,nasa,hip 21152 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hip 29442 b,nasa,hip 29442 c,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,hu aqr ab d,nasa,hu aqr ab b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,itg 15b,nasa,itg 15 b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-120 b,nasa,k2-10 b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-16 d,nasa,k2-136 d,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-166 c,nasa,k2-16 c,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-168 c,nasa,k2-16 c,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-256 b,nasa,k2-25 b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-282 c,nasa,k2-223 c,0.875,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-399 b,nasa,k2-39 b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-41 b,nasa,k2-141 b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,k2-50 c,nasa,k2-350 c,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kappa and b,nasa,kap and b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kappa crb b,nasa,kap crb b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kapteyn b,nasa,kapteyn c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kelt-2a b,nasa,kelt-2 a b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kelt-4a b,nasa,kelt-4 a b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-13 a b,nasa,kepler-410 a b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-16 ab b,nasa,kepler-1660 ab b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-1658 b,nasa,kepler-158 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-1708 b-i,nasa,kepler-1708 b,0.9286,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-324 d,nasa,kepler-24 d,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-34 ab b,nasa,kepler-34 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-35 ab b,nasa,kepler-35 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-38 ab b,nasa,kepler-38 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-469 b,nasa,kepler-1469 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-47 ab b,nasa,kepler-47 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-47 ab c,nasa,kepler-47 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-47 ab d,nasa,kepler-47 b,0.88,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-470 b,nasa,kepler-1470 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-486 b,nasa,kepler-1486 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-488 b,nasa,kepler-1488 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-492 b,nasa,kepler-1492 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-494 b,nasa,kepler-1494 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-503 b,nasa,kepler-1503 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-628 b,nasa,kepler-1628 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-699 b,nasa,kepler-1699 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-706 b,nasa,kepler-76 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-71 b,nasa,kepler-171 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-807 b,nasa,kepler-1807 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-840 b,nasa,kepler-1840 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-854 b,nasa,kepler-1854 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-89 b,nasa,kepler-189 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-89 c,nasa,kepler-189 c,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-89 d,nasa,kepler-289 d,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-89 e,nasa,kepler-289 e,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 b,nasa,kepler-190 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 c,nasa,kepler-190 c,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 d,nasa,kepler-290 d,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 e,nasa,kepler-20 e,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 f,nasa,kepler-20 f,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 g,nasa,kepler-20 g,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-90 h,nasa,kepler-90 i,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kepler-968 d,nasa,kepler-68 d,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2016-blg-2605 b,nasa,kmt-2016-blg-2605l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2017-blg-2509 b,nasa,kmt-2017-blg-2509l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-0030 b,nasa,kmt-2018-blg-0030l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-0087 b,nasa,kmt-2018-blg-0087l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-0247 b,nasa,kmt-2018-blg-0247l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-1743 b,nasa,kmt-2018-blg-1743l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-2004 b,nasa,kmt-2018-blg-0029l b,0.8718,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-2602 b,nasa,kmt-2018-blg-2602l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2018-blg-2718 b,nasa,kmt-2018-blg-0247l b,0.8718,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2019-blg-0253 b,nasa,kmt-2019-blg-0253l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2019-blg-1042 b,nasa,kmt-2019-blg-1042l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2019-blg-1552 b,nasa,kmt-2019-blg-1552l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2019-blg-1715 b,nasa,kmt-2019-blg-1715l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2019-blg-2974 b,nasa,kmt-2019-blg-2974l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0240 b,nasa,kmt-2021-blg-0240l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0240 c,nasa,kmt-2021-blg-0240l b,0.9231,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0320 b,nasa,kmt-2021-blg-0320l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0712 b,nasa,kmt-2021-blg-0712l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0748 b,nasa,kmt-2021-blg-0748l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0909 b,nasa,kmt-2021-blg-0909l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-0912 b,nasa,kmt-2021-blg-0912l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1105 b,nasa,kmt-2021-blg-1105l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1253 b,nasa,kmt-2021-blg-1253l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1303 b,nasa,kmt-2021-blg-1303l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1372 b,nasa,kmt-2021-blg-1372l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1554 b,nasa,kmt-2021-blg-1554l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1898 b,nasa,kmt-2021-blg-1898l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-1931 b,nasa,kmt-2021-blg-1391l b,0.9231,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,kmt-2021-blg-2478 b,nasa,kmt-2021-blg-2478l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1194 b,nasa,koi-94 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1194 c,nasa,koi-94 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-12 c,nasa,koi-142 c,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1299 b,nasa,koi-12 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-135 b,nasa,koi-13 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-142 d,nasa,koi-142 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1783 b,nasa,koi-13 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-183 b,nasa,koi-13 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1843 02,nasa,koi-1783 02,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1873 01,nasa,koi-1783 01,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-1873 02,nasa,koi-1783 02,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-192 b,nasa,koi-12 b,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-195 b,nasa,koi-319 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-201 b,nasa,koi-217 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-2113 b,nasa,koi-13 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-314 b,nasa,koi-134 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-314 c,nasa,koi-134 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-341 b,nasa,koi-134 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-341 c,nasa,koi-134 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-423 b,nasa,koi-142 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-428 b,nasa,koi-142 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-4878 b,nasa,koi-4978 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-680 b,nasa,koi-3680 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,koi-847 c,nasa,koi-984 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,lkca 15 d,nasa,lkca 15 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,lupus-tr 3b,nasa,lupus-tr-3 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,mascara-5 b,nasa,mascara-1 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa 2008-blg-310l b,nasa,moa-2008-blg-310l b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa 2011-blg-322l b,nasa,moa-2011-blg-322l b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa-2010-blg-311 b,nasa,moa-2010-blg-117l b,0.9189,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa-2014-blg-472 b,nasa,moa-2010-blg-477l b,0.8649,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa-2016-blg-231 b,nasa,moa-2016-blg-319l b,0.9189,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,moa-2020-blg-135 b,nasa,moa-2020-blg-135l b,0.973,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ngts-11 c,nasa,ngts-11 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle--2018-blg-0516 b,nasa,ogle-2018-blg-0516l b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2005-blg-71l b,nasa,ogle-2005-blg-071l b,0.9744,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2008-blg-092l a b,nasa,ogle-2008-blg-092l b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2011-blg-251l b,nasa,ogle-2011-blg-0251l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2013-blg-0723l b b,nasa,ogle-2013-blg-0341l b b,0.913,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2014-blg-0319 b,nasa,ogle-2014-blg-0319l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2015-blg-0563l b,nasa,ogle-2012-blg-0563l b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2016-blg-1928,nasa,ogle-2016-blg-1598l b,0.8718,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2017-blg-0114 b,nasa,ogle-2017-blg-1140l b,0.9268,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2017-blg-1049 b,nasa,ogle-2017-blg-1049l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2017-blg-1099 b,nasa,ogle-2017-blg-1099l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0298 b,nasa,ogle-2018-blg-0298l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0383 b,nasa,ogle-2018-blg-0383l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0506 b,nasa,ogle-2018-blg-0506l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0799 b,nasa,ogle-2018-blg-0799l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0962,nasa,ogle-2018-blg-0962l b,0.9231,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-0977 b,nasa,ogle-2018-blg-0977l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-1119 b,nasa,ogle-2018-blg-1119l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-1185 b,nasa,ogle-2018-blg-1185l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2018-blg-1544 b,nasa,ogle-2017-blg-1434l b,0.878,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2019-blg-0299 b,nasa,ogle-2019-blg-0299l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2019-blg-0960 b,nasa,ogle-2019-blg-0960l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2019-blg-1470lab b,nasa,ogle-2019-blg-1470l ab c,0.9362,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ogle-2019-blg-1492 b,nasa,ogle-2019-blg-1492l b,0.9756,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,ph-2 b,nasa,ph2 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,psr 1257 12 a,nasa,psr b1257 12 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,psr 1257 12 b,nasa,psr b1257 12 b,0.963,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,psr 1257 12 c,nasa,psr b1257 12 c,0.963,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,sweeps-11,nasa,sweeps-11 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,sweeps-4,nasa,sweeps-4 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tau boo a b,nasa,tau boo b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tau ceti f,nasa,tau cet f,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tau ceti g,nasa,tau cet g,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tau ceti h,nasa,tau cet h,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tcp j05074264 2447555l b,nasa,tcp j05074264 2447555 b,0.9787,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tic 172900988 ab b,nasa,tic 172900988 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1098 b,nasa,toi-198 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1272 c,nasa,toi-1224 c,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1338 ab b,nasa,toi-1338 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1430 b,nasa,toi-1130 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1444 c,nasa,toi-1444 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-150 b,nasa,toi-1750 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-1683 b,nasa,toi-163 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-203 b,nasa,toi-1203 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-2152 b,nasa,toi-2152 a b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-216 b,nasa,toi-2136 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-216 c,nasa,toi-201 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-2193 b,nasa,toi-213 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-3540 b,nasa,toi-540 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-4138 b,nasa,toi-1238 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-561 f,nasa,toi-561 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-620 c,nasa,toi-201 c,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,toi-836 c,nasa,toi-1836 c,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,tres-4 a b,nasa,tres-4 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,usco1556 a b,nasa,usco1556 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,usco1621 a b,nasa,usco1621 b,0.9091,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,uscoctio 108 b,nasa,usco ctio 108 b,0.9655,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-109 b,nasa,wasp-10 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-111 b,nasa,wasp-11 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-112 b,nasa,wasp-11 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-122 b,nasa,wasp-12 b,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-126 c,nasa,wasp-126 b,0.9,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-18 c,nasa,wasp-148 c,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-34 c,nasa,wasp-34 b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,wasp-81 c,nasa,wasp-8 c,0.9412,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,xo-2n b,nasa,xo-2 n b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,xo-2s b,nasa,xo-2 s b,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+xml,xo-2s c,nasa,xo-2 s c,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,gliese 514 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,gliese 625 b,nasa,gliese 12 b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,k2-155d,nasa,k2-155 d,0.9333,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,k2-288bb,nasa,k2-288 b b,0.8889,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,k2-72e,nasa,k2-72 e,0.9231,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1229b,nasa,kepler-1229 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1410b,nasa,kepler-1410 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1455b,nasa,kepler-1455 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1540b,nasa,kepler-1540 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-155c,nasa,kepler-155 c,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1606b,nasa,kepler-1606 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1649c,nasa,kepler-1649 c,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1652b,nasa,kepler-1652 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1653b,nasa,kepler-1653 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-1701b,nasa,kepler-1701 b,0.96,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-174d,nasa,kepler-174 d,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-186f,nasa,kepler-186 f,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-22b,nasa,kepler-22 b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-283c,nasa,kepler-283 c,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-296e,nasa,kepler-296 e,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-296f,nasa,kepler-296 f,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-440b,nasa,kepler-440 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-442b,nasa,kepler-442 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-443b,nasa,kepler-443 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-452b,nasa,kepler-452 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-62e,nasa,kepler-62 e,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-62f,nasa,kepler-62 f,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,kepler-705b,nasa,kepler-705 b,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,ltt 1445 ad,nasa,ltt 1445 a b,0.8696,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,tau ceti f,nasa,tau cet f,0.9474,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,toi-2094 ab,nasa,toi-2094 b,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,trappist-1e,nasa,trappist-1 e,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,trappist-1f,nasa,trappist-1 f,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,trappist-1g,nasa,trappist-1 g,0.9565,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.
+wikipedia,wolf 1061c,nasa,wolf 1061 c,0.9524,PENDING_MANUAL_REVIEW,Suggested only; do not auto-merge without manual verification.

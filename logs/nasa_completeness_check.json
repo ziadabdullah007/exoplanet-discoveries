@@ -1,0 +1,42 @@
+{
+  "checked_at_utc": "2026-12-08T01:07:34+00:00",
+  "table": "ps",
+  "query_scope": "All published parameter-solution rows in NASA Planetary Systems (ps), which contains solutions for confirmed exoplanets. Team 1 retains all solutions and default_flag; Team 2 selects default solutions downstream.",
+  "live_api": {
+    "status": "success",
+    "smoke_test_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+TOP+1+pl_name%2C+hostname%2C+disc_year%2C+default_flag+FROM+ps&format=csv",
+    "smoke_test_rows": 1,
+    "count_query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+COUNT%28%2A%29+AS+total_records+FROM+ps&format=csv",
+    "all_ps_solution_rows": 40432,
+    "default_flag_1_query_url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=SELECT+COUNT%28%2A%29+AS+default_records+FROM+ps+WHERE+default_flag+%3D+1&format=csv",
+    "default_solution_rows": 6476
+  },
+  "local_data": {
+    "interim_csv": "data/interim/nasa_planets_raw.csv",
+    "interim_rows": 40432,
+    "interim_default_flag_1_rows": 6476,
+    "latest_manifest_run_utc": "2026-12-08T01:05:57+00:00",
+    "latest_run_raw_rows": 40432,
+    "latest_run_raw_pages": [
+      {
+        "file": "data/raw/nasa/snapshots/20261208T010557+0000/page_0001.csv",
+        "rows": 40432,
+        "manifest_row_count": 40432,
+        "sha256_matches_manifest": true
+      }
+    ]
+  },
+  "integrity": {
+    "missing_raw_files": [],
+    "sha256_mismatches": [],
+    "all_latest_raw_hashes_match": true
+  },
+  "comparison": {
+    "live_count_equals_local_interim": true,
+    "live_count_equals_latest_raw_snapshot": true,
+    "local_default_count_equals_live_default_count": true,
+    "local_interim_equals_latest_raw_snapshot": true,
+    "complete_for_nasa_ps_query": true
+  },
+  "important_note": "The ps table contains multiple published solutions for some confirmed planets. The total row count is therefore a solution-row count, not a count of unique planets. default_flag=1 identifies NASA's default solution; it is retained for downstream selection and is not used to filter Team 1's raw ingestion."
+}

@@ -1,0 +1,9 @@
+timestamp_utc,source,step,rows_before,rows_after,rows_rejected,rule_description
+2026-12-08T01:11:41.418889+00:00,xml,drop_missing_planet_name,5414,5414,0,Reject rows without valid planet_name or normalized_planet_name
+2026-12-08T01:11:41.437525+00:00,xml,deduplicate_by_normalized_name,5414,5414,0,Deduplicate on normalized_planet_name keeping row with most non-null fields
+2026-12-08T01:11:49.090558+00:00,nasa,nasa_default_row_selection,40432,6476,33956,Retain only rows where default_flag == 1
+2026-12-08T01:11:49.092475+00:00,nasa,drop_missing_planet_name,6476,6476,0,Reject rows without valid planet_name or normalized_planet_name
+2026-12-08T01:11:49.101211+00:00,nasa,deduplicate_by_normalized_name,6476,6476,0,Deduplicate on normalized_planet_name keeping row with most non-null fields
+2026-12-08T01:11:50.070858+00:00,wikipedia,drop_missing_planet_name,89,89,0,Reject rows without valid planet_name or normalized_planet_name
+2026-12-08T01:11:50.074414+00:00,wikipedia,deduplicate_by_normalized_name,89,86,3,Deduplicate on normalized_planet_name keeping row with most non-null fields
+2026-12-08T01:11:50.077188+00:00,wikipedia,nullify_non_positive_distance_ly,86,86,0,Replaced 1 non-positive (<=0) values in distance_ly with NaN (no imputation)
